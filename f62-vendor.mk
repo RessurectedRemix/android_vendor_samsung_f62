@@ -72,7 +72,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     gatekeeper.exynos9825 \
     sensors.sensorhub \
-    libspatializerparamstorage \
     libswdap \
     android.hardware.gnss@2.1-impl \
     gps.default \
